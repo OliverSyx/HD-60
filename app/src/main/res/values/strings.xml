@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">HD60 Video</string>
+    <string name="pick_video">Pilih video</string>
+    <string name="upscale_label">Perjelas ke HD (Real-ESRGAN, lebih lama)</string>
+    <string name="start">Mulai proses</string>
+    <string name="cancel">Batalkan</string>
+    <string name="open_result">Buka hasil</string>
+    <string name="no_video">Belum ada video dipilih</string>
+</resources>
